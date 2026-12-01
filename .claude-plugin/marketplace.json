@@ -1,0 +1,5 @@
+{
+  "name": "mert-mods",
+  "owner": { "name": "mert" },
+  "plugins": [{ "name": "gece-aurora", "source": "./gece-aurora" }]
+}
